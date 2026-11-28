@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Garden Privacy Policy</title>
+<style>
+  :root { --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --accent: #1f8a4c; --line: #e5e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --text: #f5f5f7; --muted: #a1a1a6; --accent: #4cd07d; --line: #2c2c2e; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 34px; margin: 0 0 4px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .date { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>My Garden Privacy Policy</h1>
+  <p class="date">Effective November 28, 2026</p>
+
+  <p>My Garden does not collect, sell or share your personal information. It has no accounts, no
+  advertising, no analytics and no tracking. Everything the app knows about your garden stays on your
+  device and on your own garden hub.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li>Your sensors, plant names, zones, moisture readings and calibration.</li>
+    <li>Your preferences, including the location you type in for weather.</li>
+    <li>Your hub's update key, which is kept in the iOS Keychain.</li>
+  </ul>
+  <p>Deleting the app deletes this data. The developer never receives it.</p>
+
+  <h2>Your garden hub</h2>
+  <p>The app talks directly to your My Garden hub over your home WiFi to read sensor data, send screen
+  settings and install firmware updates. This traffic stays on your local network and is signed with
+  your own key.</p>
+
+  <h2>Services the app contacts</h2>
+  <p>To show weather and plant information, the app sends the minimum needed to these public services.
+  None of these requests include your name, contact details or any identifier for you or your device.</p>
+  <ul>
+    <li><strong>Apple Maps</strong>: the ZIP code or city you enter, to find its coordinates.</li>
+    <li><strong>U.S. National Weather Service (weather.gov)</strong>: those coordinates, for the forecast and weather alerts.</li>
+    <li><strong>Open-Meteo</strong>: those coordinates, for the 10-day forecast.</li>
+    <li><strong>NOAA Tides &amp; Currents</strong>: the nearest tide station, if you turn on the tide gauge.</li>
+    <li><strong>GitHub</strong>: to download plant database and firmware updates. Nothing about you is sent.</li>
+  </ul>
+  <p>Each service handles requests under its own privacy policy and may see your IP address, as with
+  any internet request.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Notifications</strong>: for watering, temperature and fertilizer reminders, scheduled on your device.</li>
+    <li><strong>Calendar</strong> (optional): to add fertilizer reminders to a "My Garden" calendar. The app only reads
+    and changes events in that calendar.</li>
+    <li><strong>Local network</strong>: to find and talk to your garden hub.</li>
+  </ul>
+  <p>The app does not use your device's location, contacts, photos, camera or microphone.</p>
+
+  <h2>Children</h2>
+  <p>My Garden is not directed to children and does not knowingly collect information from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent by opening an issue at
+  <a href="https://github.com/zholtel/nursery-plant-database/issues">github.com/zholtel/nursery-plant-database/issues</a>.</p>
+</main>
+</body>
+</html>
