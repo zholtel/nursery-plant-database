@@ -1,11 +1,11 @@
 {
-  "published": "2026-11-28T06:03:29Z",
+  "published": "2026-11-28T08:49:31Z",
   "hub": {
-    "version": "1.2.0",
-    "file": "hub-1.2.0.bin",
-    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/hub-1.2.0.bin",
-    "size": 1083072,
-    "sha256": "20b2af97a667f18b2846c11c8eacca96071a7043ad3a7263d0382d7a466d0da0"
+    "version": "1.3.0",
+    "file": "hub-1.3.0.bin",
+    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/hub-1.3.0.bin",
+    "size": 1119056,
+    "sha256": "ba53779ad295be23a4656b127151ef8664d50cb1cb73558ab6330725123df302"
   },
   "node": {
     "version": "1.1.0",
