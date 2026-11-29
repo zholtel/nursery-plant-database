@@ -33,14 +33,17 @@
   <ul>
     <li>Your sensors, plant names, zones, moisture readings and calibration.</li>
     <li>Your preferences, including the location you type in for weather.</li>
-    <li>Your hub's update key, which is kept in the iOS Keychain.</li>
+    <li>Your hub's key, which the hub makes itself and gives the app during setup. It is kept in the iOS Keychain.</li>
   </ul>
   <p>Deleting the app deletes this data. The developer never receives it.</p>
 
   <h2>Your garden hub</h2>
   <p>The app talks directly to your My Garden hub over your home WiFi to read sensor data, send screen
   settings and install firmware updates. This traffic stays on your local network and is signed with
-  your own key.</p>
+  your hub's own key.</p>
+  <p>During setup, the app sends your home WiFi name and password to the hub over the hub's own
+  password-protected setup network, so the hub can join your WiFi. They are stored only on the hub and
+  are never sent to sensors or to the developer.</p>
 
   <h2>Services the app contacts</h2>
   <p>To show weather and plant information, the app sends the minimum needed to these public services.
