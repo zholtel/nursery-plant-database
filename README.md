@@ -9,10 +9,3 @@ Fast Growing Trees). Fields a listing didn't state are filled from the plant typ
 row's `estimated` list. Values are typical ranges; check local guidance before planting.
 
 Updated monthly.
-
-## cannabis_strains.json (optional add-on)
-
-368 single-strain cannabis seed listings from ILGM (no packs or mixes), in the same format as
-`nursery_plants.json` plus a `cannabis` object: seed type, genotype, lineage, THC %, CBD level,
-effects, flavors, terpenes, yield, flowering days, seed-to-harvest estimate, grow methods, light
-schedule, difficulty and climate. The My Garden app downloads it only when the add-on is turned on.
