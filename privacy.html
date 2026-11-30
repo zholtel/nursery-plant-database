@@ -25,9 +25,9 @@
   <h1>My Garden Privacy Policy</h1>
   <p class="date">Effective November 29, 2026</p>
 
-  <p>My Garden does not collect, sell or share your personal information. It has no accounts, no
-  advertising, no analytics and no tracking. Everything the app knows about your garden stays on your
-  device and on your own garden hub.</p>
+  <p>My Garden does not sell or share your personal information. It has no sign-up, no advertising, no
+  analytics and no tracking. Unless you turn on Remote Access, everything the app knows about your garden
+  stays on your devices and on your own garden hub.</p>
 
   <h2>What stays on your device</h2>
   <ul>
@@ -35,7 +35,16 @@
     <li>Your preferences, including the location you type in for weather.</li>
     <li>Your hub's key, which the hub makes itself and gives the app during setup. It is kept in the iOS Keychain.</li>
   </ul>
-  <p>Deleting the app deletes this data. The developer never receives it.</p>
+  <p>Home Screen and Lock Screen widgets and Siri read a short summary of your plants' moisture that the
+  app keeps on your device.</p>
+  <p>Deleting the app deletes this data. The developer never receives it, except as described under
+  Remote Access below if you turn it on.</p>
+
+  <h2>iCloud</h2>
+  <p>If you are signed in to iCloud, the app keeps your sensors, plants, zones and calibration in sync
+  between your own devices using your private iCloud database, and your hub's key in iCloud Keychain.
+  This data is stored by Apple in your iCloud account and is not visible to the developer. You can turn
+  iCloud sync off in the app's Preferences.</p>
 
   <h2>Your garden hub</h2>
   <p>The app talks directly to your My Garden hub over your home WiFi to read sensor data, send screen
@@ -44,6 +53,21 @@
   <p>During setup, the app sends your home WiFi name and password to the hub over the hub's own
   password-protected setup network, so the hub can join your WiFi. They are stored only on the hub and
   are never sent to sensors or to the developer.</p>
+
+  <h2>Remote Access and push alerts (optional)</h2>
+  <p>Remote Access is off until you turn it on. When it is on, your hub sends its sensor readings to the
+  My Garden Cloud server every few minutes so you can check your garden away from home and receive
+  watering and hub-offline alerts. The server stores:</p>
+  <ul>
+    <li>Your hub's ID and firmware version, and a one-way hash of keys derived from your hub's key.</li>
+    <li>Each sensor's number, the plant name and zone you gave it, its ideal moisture and calibration.</li>
+    <li>Moisture readings for the last 90 days. Older readings are deleted automatically.</li>
+    <li>Your alert settings and your devices' Apple push notification tokens, used only to send you alerts.</li>
+  </ul>
+  <p>No name, email address, location or WiFi details are sent. The data is used only to run Remote
+  Access and alerts, is never sold or shared, and is not used for advertising. Alerts are delivered through
+  Apple Push Notification service. You can delete everything stored for your hub at any time with
+  <em>Delete My Cloud Data</em> in Preferences &rarr; Remote Access; this also turns Remote Access off.</p>
 
   <h2>Services the app contacts</h2>
   <p>To show weather and plant information, the app sends the minimum needed to these public services.
@@ -64,7 +88,8 @@
 
   <h2>Permissions</h2>
   <ul>
-    <li><strong>Notifications</strong>: for watering, temperature and fertilizer reminders, scheduled on your device.</li>
+    <li><strong>Notifications</strong>: for watering, temperature and fertilizer reminders, scheduled on your device,
+    and for alerts from My Garden Cloud if you turn on Remote Access.</li>
     <li><strong>Calendar</strong> (optional): to add fertilizer reminders to a "My Garden" calendar. The app only reads
     and changes events in that calendar.</li>
     <li><strong>Local network</strong>: to find and talk to your garden hub.</li>
