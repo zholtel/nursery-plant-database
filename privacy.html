@@ -63,11 +63,22 @@
     <li>Each sensor's number, the plant name and zone you gave it, its ideal moisture and calibration.</li>
     <li>Moisture readings for the last 90 days. Older readings are deleted automatically.</li>
     <li>Your alert settings and your devices' Apple push notification tokens, used only to send you alerts.</li>
+    <li>For the TV dashboard: the weather location you entered in the app, rounded to about 1 km, its time
+    zone, your temperature unit, the nearest tide station and which optional gauges you turned on. The
+    server uses these to get the forecast from Open-Meteo and tides from NOAA, as the app does.</li>
   </ul>
-  <p>No name, email address, location or WiFi details are sent. The data is used only to run Remote
+  <p>No name, email address, precise location or WiFi details are sent. The data is used only to run Remote
   Access and alerts, is never sold or shared, and is not used for advertising. Alerts are delivered through
   Apple Push Notification service. You can delete everything stored for your hub at any time with
   <em>Delete My Cloud Data</em> in Preferences &rarr; Remote Access; this also turns Remote Access off.</p>
+
+  <h2>Alexa and Google Home (optional)</h2>
+  <p>If you link My Garden to Alexa or Google Home with a one-time code from the app, the assistant can
+  ask My Garden Cloud for your garden when you ask it to, and shows the dashboard on the screen you
+  choose. The server keeps only a token for each linked assistant. Amazon and Google receive the
+  dashboard picture and the spoken summary of which plants need water, and handle your voice requests
+  under their own privacy policies. You can unlink at any time in Preferences &rarr; Remote Access, or in
+  the Alexa or Google Home app. Deleting your cloud data also unlinks them.</p>
 
   <h2>Services the app contacts</h2>
   <p>To show weather and plant information, the app sends the minimum needed to these public services.
