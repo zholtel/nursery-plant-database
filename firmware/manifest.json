@@ -1,17 +1,35 @@
 {
-  "published": "2026-11-28T20:27:10Z",
+  "published": "2026-12-10T00:49:55Z",
   "hub": {
-    "version": "1.5.0",
-    "file": "hub-1.5.0.bin",
-    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/hub-1.5.0.bin",
-    "size": 1134720,
-    "sha256": "27cc6369a24012eeb72b047f7128a4227b77d862d7d97f7bb674b24e0bf523b5"
+    "version": "2.5.0",
+    "file": "hub-2.5.0.bin",
+    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/hub-2.5.0.bin",
+    "size": 1289744,
+    "sha256": "063fe7c44db7d3ada37a5e758491bccb5683a800af027d854cf485c4592fe917",
+    "signature": "MEUCIFAlDy6/v3eFmRBcHs6lMr/xs9ZQTrliEy0e5hIxOODQAiEA+y7W9qhs8rxWSUSCPW7BnUtdqrGm/ooRfNp8TEKO2xs="
   },
   "node": {
-    "version": "1.3.0",
-    "file": "node-1.3.0.bin",
-    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/node-1.3.0.bin",
-    "size": 297520,
-    "sha256": "77129b443e60fcb3d67b33f7983ac86e0373fef837ebb950f562c10d0f2a6da8"
+    "version": "2.0.1",
+    "file": "node-2.0.1.bin",
+    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/node-2.0.1.bin",
+    "size": 300384,
+    "sha256": "f75edd455bfa50cf64c377ee3a3bcb89f32a23183f8f30d3c09212d83d28fef5",
+    "signature": "MEUCIEZlSdbOD6ry5bc2zr9ATPy1NYrtCWxgnpeE3/oUaxh7AiEAgGoNN0VSN9iPCxvi3Wo0tcDPFu37H/FEDDCgqP5/ynM="
+  },
+  "speaker": {
+    "version": "1.0.1",
+    "file": "speaker-1.0.1.bin",
+    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/speaker-1.0.1.bin",
+    "size": 1813616,
+    "sha256": "8caa86ee943987be837a959a9d0ddd5f369301a513cd50545fbaabc547c03b2b",
+    "signature": "MEQCIC5QqzVnhxS65MSCJ/zIVWW1gJEXFuT+oC0AwG8nlv/zAiBzvDRfMDJtxtiTEDBWY0xfb9z2ae3nRAjgGXq/D2efXg=="
+  },
+  "light": {
+    "version": "1.0.0",
+    "file": "light-1.0.0.bin",
+    "url": "https://raw.githubusercontent.com/zholtel/nursery-plant-database/main/firmware/light-1.0.0.bin",
+    "size": 1170576,
+    "sha256": "50730d7efed24cd952b32223f78e25b7a5e16bd9b3f084b344d902f56200bb98",
+    "signature": "MEUCIQCclv78uFol1pv0pnBd+9eaL5r2ov9ymMXSidiDHxDuzgIgV8SVihz4JyB3Hl49V3HmYYLxkvchNKZxz7wz3PE8vXM="
   }
 }
